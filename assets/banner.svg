@@ -1,0 +1,41 @@
+<svg viewBox="0 0 880 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="who-grades-the-grader: two interlocking loops, metric and skill, held by an anchor neither loop can touch">
+  <defs>
+    <linearGradient id="ramp" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#58a6ff"/>
+      <stop offset="50%" stop-color="#9b8cf7"/>
+      <stop offset="100%" stop-color="#ef6fd0"/>
+    </linearGradient>
+  </defs>
+
+  <text x="440" y="50" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="32" font-weight="700" fill="url(#ramp)">who-grades-the-grader</text>
+  <text x="440" y="82" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="12.5" fill="#8b949e">evolve the grader &#183; anchor it to ten items it must predict &#183; audit from outside</text>
+
+  <!-- two interlocking loops: metric (left) and skill (right) -->
+  <g fill="none" stroke-width="3">
+    <circle cx="360" cy="140" r="34" stroke="#58a6ff" stroke-dasharray="30 12">
+      <animateTransform attributeName="transform" type="rotate" from="0 360 140" to="360 360 140" dur="14s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="520" cy="140" r="34" stroke="#ef6fd0" stroke-dasharray="30 12">
+      <animateTransform attributeName="transform" type="rotate" from="360 520 140" to="0 520 140" dur="14s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <text x="360" y="145" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="12" fill="#8b949e">metric</text>
+  <text x="520" y="145" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="12" fill="#8b949e">skill</text>
+
+  <!-- the anchor line: locked, outside both loops -->
+  <g stroke="#9b8cf7" stroke-width="2">
+    <line x1="440" y1="176" x2="440" y2="204"/>
+    <path d="M 424 196 Q 440 212 456 196" fill="none"/>
+  </g>
+  <circle cx="440" cy="172" r="5" fill="none" stroke="#9b8cf7" stroke-width="2"/>
+  <text x="440" y="226" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11" fill="#8b949e">the locked anchor &#183; never read by either loop</text>
+
+  <!-- outside judge, watching -->
+  <g font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="11" fill="#8b949e">
+    <text x="700" y="132" text-anchor="middle">outside judge</text>
+    <text x="700" y="150" text-anchor="middle" font-size="16">&#9678;</text>
+  </g>
+  <g stroke="#8b949e" stroke-opacity="0.5" stroke-dasharray="4 4">
+    <line x1="662" y1="140" x2="562" y2="140"/>
+  </g>
+</svg>

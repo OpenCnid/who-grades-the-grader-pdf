@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "updated": "2026-07-18",
+  "repo": "https://github.com/OpenCnid/who-grades-the-grader-pdf",
+  "notes": [
+    {
+      "id": "2026-who-grades-the-grader",
+      "path": "density-chain.md",
+      "title": "Who Grades the Grader? Co-Evolving Evaluation Metrics and Skills for Self-Improving LLM Agents",
+      "authors": [
+        "Xing Zhang",
+        "Guanghui Wang",
+        "Yanwei Cui",
+        "Ziyuan Li",
+        "Wei Qiu",
+        "Bing Zhu",
+        "Peiyang He"
+      ],
+      "lab": "aws-genai-innovation-center-hsbc",
+      "year": 2026,
+      "venue": "arXiv preprint (cs.AI), 2026",
+      "canonical": "https://arxiv.org/abs/2607.12790",
+      "pinned_version": "arXiv:2607.12790v1",
+      "pinned_date": "2026-07-14",
+      "source_license": "CC BY-NC-SA 4.0",
+      "date_summarized": "2026-07-18",
+      "verified_against_source": "2026-07-18",
+      "tier_budget_words": 150,
+      "tags": [
+        "llm-agents",
+        "self-improvement",
+        "evaluation",
+        "metric-evolution",
+        "llm-as-judge",
+        "goodhart"
+      ]
+    }
+  ]
+}
