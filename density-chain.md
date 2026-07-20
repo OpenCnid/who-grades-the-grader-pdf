@@ -5,7 +5,7 @@ venue: "arXiv preprint (cs.AI), 2026"
 source: "https://arxiv.org/abs/2607.12790 (pinned: arXiv:2607.12790v1, 2026-07-14)"
 license: "CC BY-NC-SA 4.0 (per the arXiv record)"
 date_summarized: 2026-07-18
-verified_against_source: 2026-07-18
+verified_against_source: 2026-07-20
 tier_budget_words: 150
 tags: [llm-agents, self-improvement, evaluation, metric-evolution, llm-as-judge, goodhart]
 entity_ledger:
@@ -168,6 +168,13 @@ teaching) is the finding we'd most like to replicate before leaning on it.
 - Verified against source: 2026-07-18, studied from the arXiv v1 PDF fetched
   fresh from the versioned endpoint; section, table, figure, equation, and
   algorithm numbering follows that PDF
+- Re-verified against source: 2026-07-20, from a fresh clone and a fresh fetch
+  of the same versioned endpoint (arXiv:2607.12790v1). The fetched PDF's
+  SHA-256 matches the bytes originally studied
+  (cf7aca4728e25c52ca1947b211d3fd9709ea741891c282daaec9efbfd2d4b05f), v1
+  remains the only and latest version per the arXiv record, and every T1–T5
+  claim, Key-results row, and locator was re-checked against the source with
+  no discrepancies found
 - Source license: CC BY-NC-SA 4.0, per the arXiv record
 - The paper states its code as released (all loops, op packs, split
   builders, screening scripts, judge protocols; runs write structured
